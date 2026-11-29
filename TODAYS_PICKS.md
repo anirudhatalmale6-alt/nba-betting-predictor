@@ -1,6 +1,6 @@
-# NBA Betting Picks - Saturday, November 28, 2026
+# NBA Betting Picks - Sunday, November 29, 2026
 
-*Last updated: 2026-11-28 09:53 PM ET*
+*Last updated: 2026-11-29 09:57 PM ET*
 
 ## No Games Today
 
