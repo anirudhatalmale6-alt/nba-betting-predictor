@@ -1,6 +1,6 @@
-# NBA Betting Picks - Wednesday, December 30, 2026
+# NBA Betting Picks - Thursday, December 31, 2026
 
-*Last updated: 2026-12-30 08:54 PM ET*
+*Last updated: 2026-12-31 09:03 PM ET*
 
 ## No Games Today
 
